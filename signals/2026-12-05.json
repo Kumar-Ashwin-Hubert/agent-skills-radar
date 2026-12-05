@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "collected_at": "2026-12-05T08:13:18.643290+00:00",
+ "window": {
+  "start": "2026-11-28",
+  "end": "2026-12-05"
+ },
+ "status": {
+  "hn:SKILL.md": "ok",
+  "hn:agent skills": "ok",
+  "hn:claude skills": "ok",
+  "hn:claude code skill": "ok",
+  "hn:agent skill": "ok",
+  "reddit:ClaudeAI": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 404: Not Found",
+  "reddit:ClaudeCode": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests",
+  "reddit:cursor": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests",
+  "reddit:ChatGPTCoding": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests",
+  "reddit:GithubCopilot": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests",
+  "reddit:LocalLLaMA": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 404: Not Found"
+ },
+ "hacker_news": [
+  {
+   "title": "Show HN: SkillUnit – build your agent skill from your tests",
+   "url": "https://github.com/Elecash/skillunit",
+   "hn_url": "https://news.ycombinator.com/item?id=50746821",
+   "points": 4,
+   "comments": 1,
+   "created_at": "2026-12-03T15:05:35Z"
+  },
+  {
+   "title": "Empathy – This is a skill that helps AI agents talk to humans",
+   "url": "https://github.com/danielroe/empathy",
+   "hn_url": "https://news.ycombinator.com/item?id=50721740",
+   "points": 4,
+   "comments": 1,
+   "created_at": "2026-12-01T22:09:50Z"
+  },
+  {
+   "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+   "url": "https://uikits.tech",
+   "hn_url": "https://news.ycombinator.com/item?id=50770664",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-12-05T05:39:49Z"
+  },
+  {
+   "title": "Raku AI-Agent Skills",
+   "url": "https://raku-advent.blog/2026/12/04/day-4-raku-ai-agent-skills/",
+   "hn_url": "https://news.ycombinator.com/item?id=50760007",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-12-04T12:43:25Z"
+  },
+  {
+   "title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+   "url": "https://deepwissen.com/articles/why-i-built-preflight/",
+   "hn_url": "https://news.ycombinator.com/item?id=50682134",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-11-28T21:17:54Z"
+  },
+  {
+   "title": "Build-from-existing – an agent skill for designing from work that exists",
+   "url": "https://github.com/ChampPhil/build-from-existing",
+   "hn_url": "https://news.ycombinator.com/item?id=50681457",
+   "points": 3,
+   "comments": 1,
+   "created_at": "2026-11-28T20:00:53Z"
+  },
+  {
+   "title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
+   "url": "https://github.com/getrunbase/gtm-skills",
+   "hn_url": "https://news.ycombinator.com/item?id=50714430",
+   "points": 3,
+   "comments": 0,
+   "created_at": "2026-12-01T13:01:33Z"
+  },
+  {
+   "title": "Show HN: Lekhan – an agent skill that makes print-ready PDFs",
+   "url": "https://github.com/nayan-kunwar/lekhan-pdf-skill",
+   "hn_url": "https://news.ycombinator.com/item?id=50741778",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-03T06:57:34Z"
+  },
+  {
+   "title": "Show HN: Diffusion-interface – an agent skill for refining content iteratively",
+   "url": "https://kikkupico.github.io/diffusion-interface/",
+   "hn_url": "https://news.ycombinator.com/item?id=50734468",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-02T19:25:43Z"
+  },
+  {
+   "title": "Ask HN: What are your favorite agent skills?",
+   "url": null,
+   "hn_url": "https://news.ycombinator.com/item?id=50721161",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-01T21:20:03Z"
+  },
+  {
+   "title": "Build a Basic AI Agent from Scratch: Skills",
+   "url": "https://www.ruxu.dev/articles/ai/build-an-ai-agent-skills/",
+   "hn_url": "https://news.ycombinator.com/item?id=50702701",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-11-30T17:16:32Z"
+  },
+  {
+   "title": "Show HN: Teaching agents your secure development practices over MCP",
+   "url": "https://zeroquarry.com/research/skills-over-mcp/",
+   "hn_url": "https://news.ycombinator.com/item?id=50694644",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-11-30T01:39:00Z"
+  },
+  {
+   "title": "Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh",
+   "url": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
+   "hn_url": "https://news.ycombinator.com/item?id=50680837",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-11-28T18:57:27Z"
+  },
+  {
+   "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+   "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+   "hn_url": "https://news.ycombinator.com/item?id=50680473",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-11-28T18:24:40Z"
+  },
+  {
+   "title": "Show HN: Supalock – Open-source security scanner and agent skills for Supabase",
+   "url": "https://github.com/hermes-lekkas/supalock",
+   "hn_url": "https://news.ycombinator.com/item?id=50692441",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-11-29T21:35:26Z"
+  },
+  {
+   "title": "Show HN: Self-improving Claude Code with turn-counter hook",
+   "url": "https://github.com/JonnaMat/claude-skill-self-improve",
+   "hn_url": "https://news.ycombinator.com/item?id=50753441",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-03T22:33:03Z"
+  },
+  {
+   "title": "Keeping old blog posts current with a GitHub repo of Claude skills",
+   "url": "https://aiforcontentmarketing.ai/refresh-old-content-with-ai/",
+   "hn_url": "https://news.ycombinator.com/item?id=50698911",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-11-30T12:26:12Z"
+  }
+ ],
+ "reddit": []
+}
