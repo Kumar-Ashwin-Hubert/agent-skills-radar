@@ -39,6 +39,7 @@ Each skill gets a momentum score: 30% 7-day star growth, 30% absolute 7-day gain
 |---|---|
 | 5 December 2026 | [reports/2026-12-05.md](reports/2026-12-05.md) |
 | 28 November 2026 | [reports/2026-11-28.md](reports/2026-11-28.md) |
+| 21 November 2026 | [reports/2026-11-21.md](reports/2026-11-21.md) |
 | 14 November 2026 | [reports/2026-11-14.md](reports/2026-11-14.md) |
 | 12 November 2026 | [reports/2026-11-12.md](reports/2026-11-12.md) |
 
