@@ -1,32 +1,32 @@
 # Agent Skills Radar
 
-A weekly, evidence-based ranking of trending agent skills (SKILL.md packages for Claude Code, GitHub Copilot, Codex, Cursor, Gemini CLI and similar agents). It tracks GitHub, skill registries, Hacker News and YouTube, and flags any publicly reported security concerns.
+A weekly, evidence-based ranking of trending agent skills (SKILL.md packages for Claude Code, GitHub Copilot, Codex, Cursor, Gemini CLI and similar agents). It tracks GitHub, skill registries, Hacker News, Reddit, YouTube and X, ranks skills by momentum rather than opinion, and flags any publicly reported security concerns.
 
 - Website: https://kumar-ashwin-hubert.github.io/agent-skills-radar/
 - RSS: https://kumar-ashwin-hubert.github.io/agent-skills-radar/feed.xml
-- Latest report: [reports/2026-12-05.md](reports/2026-12-05.md)
+- Latest report: [reports/2026-12-12.md](reports/2026-12-12.md)
 
-## Top 5 this week (week ending 5 December 2026)
+## Top 5 this week (week ending 12 December 2026)
 
 | Rank | Change vs last week | Skill | Section | Why it's trending |
 |---:|---|---|---|---|
-| 1 | new | [papercraft](https://github.com/xikhar/papercraft) | Media & Video | +278.5% in 7 days (#2 on HotSkills Rising, 2.3k stars, +1.7k); explainx.ai feature on 29 Nov |
-| 2 | new | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Security | +11,349 stars in 7 days, #1 on WorkflowStacks Hot; +53.2% on HotSkills; v2.1.0 covered by MarkTechPost (30 Nov); 34.5k stars now |
-| 3 | up 2 | [HyperFrames](https://github.com/heygen-com/hyperframes) | Media & Video | +4,680 stars in 7 days (WorkflowStacks, 92.6k); hyperframes 11.6K trending installs on skills.sh (66.2K across its skills); new YouTube tutorials |
-| 4 | new | [OpenGame](https://github.com/nexu-io/opengame) | Media & Video | Brand-new repo: 4.1k stars in 7 days (top riser in HotSkills Productivity); 4,265 stars and +442 in 24h on HotRepo, first listed 26 Nov |
-| 5 | new | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Frontend & Design | #1 on HotSkills Rising: +342.4% in 7 days (1.6k stars) |
+| 1 | new | [icm-architect](https://github.com/RinDig/icm-architect) | Agent-Building & Meta-Skills | +5,300 stars in 7 days (HotSkills Rising, 7 Dec); 11,350 now; explainx.ai feature (6 Dec): about 2,810 stars in a single day |
+| 2 | up 3 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Frontend & Design | +1,988 stars since last week's report (+124.2%); 3,588 now; HotSkills Rising (+1.9k, 7 Dec); StackPicks pick for everyday coding (8 Dec) |
+| 3 | down 2 | [papercraft](https://github.com/xikhar/papercraft) | Media & Video | +2,136 stars since last week's report (+92.9%); 4,436 now; #3 on skilld's X-mentions chart (12 Nov–12 Dec) |
+| 4 | new | [Gemini DemoLab](https://github.com/google-gemini/demolab) | Frontend & Design | +2,656 stars since 5 Dec (Aitopkit, approx.) (+56.5%); 7,356 now; #2 on skilld's X-mentions chart (nano-banana-parallax) |
+| 5 | new | [tear](https://github.com/anomalyco/tear) | Testing & QA | 1,538 stars since it was created on 10 Dec |
 
 ## Headline trends
 
-- Offensive-security skills broke out: Claude-BugHunter gained 11,349 stars in 7 days (+53.2%), reaching about 34.5k, after its v2.1.0 release (85 skills, 16 commands).
-- Creative and game-making skills led the growth charts: papercraft +278.5%, OpenGame 4.1k stars in its first week, gflow-cli +95.3%, and HyperFrames topped the video category with 11.6K trending installs.
-- One-job "-anything" skills are the new pattern: unslop-anything (+342.4%, top of HotSkills Rising), rust-anything (+3.3k stars) and fast-anything (+46.0%).
-- The big libraries keep compounding but slowly in percentage terms: mattpocock/skills +5,005, superpowers +4,831, ECC +4,622 and impeccable +4,049 stars in 7 days; impeccable dropped out of the Top 10.
-- Supply-chain risk is real: the TrojanPony campaign pushed 487 malicious copies of popular skills (ponytail, andrej-karpathy-skills) carrying the MopsStealer trojan, past three registry scanners.
+- Meta and structure skills took the top spot: icm-architect, which turns a process into a folder-based agent workspace, gained 5,300 stars in 7 days (HotSkills) and now has 11,350.
+- Anti-"AI slop" design is still climbing: unslop-anything more than doubled (+1,988 stars, +124.2%), and Google's Gemini DemoLab design skills added about 2,656 stars since 5 Dec.
+- Creative and media skills are still strong but cooling at the top: papercraft +92.9% (down to #3), OpenGame +2,457 stars, HyperFrames +6,176 stars while its top skill's installs dipped to 11.1K.
+- Enterprise registry demand jumped: Azure's microsoft-foundry skill reached 12.4K trending installs on skills.sh (3.7K last week), and Google agents-cli shows 25.9K across 7 skills.
+- Security stayed busy: a fake "Continuous Project Backups" skill on 531 domains, TrojanPony copies of ponytail still online, and look-alike "superpowers" repos with about 10 stars topping skills.sh installs.
 
 ## How the ranking works
 
-Each skill gets a momentum score: 30% 7-day star growth, 30% absolute 7-day gain (stars or registry installs), 25% the number of platforms it appears on (GitHub, registries, Hacker News, Reddit, YouTube, X/news) and 15% overall popularity. Mentions of the same skill are merged and forks or copies removed. Every skill is placed in one of 12 fixed sections, and a Watch out list covers only publicly reported security, prompt-injection or licensing concerns.
+Each skill gets a momentum score: 30% 7-day growth (stars or like-for-like registry installs), 30% absolute 7-day gain (stars or registry installs), 25% the number of platforms it appears on (GitHub, registries, Hacker News, Reddit, YouTube, X/news) and 15% overall popularity. Mentions of the same skill are merged and forks, copies and look-alikes removed. Every skill is placed in one of 12 fixed sections, and a Watch out list covers only publicly reported security, prompt-injection or licensing concerns.
 
 ## Data
 
@@ -37,6 +37,7 @@ Each skill gets a momentum score: 30% 7-day star growth, 30% absolute 7-day gain
 
 | Week ending | Report |
 |---|---|
+| 12 December 2026 | [reports/2026-12-12.md](reports/2026-12-12.md) |
 | 5 December 2026 | [reports/2026-12-05.md](reports/2026-12-05.md) |
 | 28 November 2026 | [reports/2026-11-28.md](reports/2026-11-28.md) |
 | 21 November 2026 | [reports/2026-11-21.md](reports/2026-11-21.md) |
