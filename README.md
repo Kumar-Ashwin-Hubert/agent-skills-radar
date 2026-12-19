@@ -4,25 +4,25 @@ A weekly, evidence-based ranking of trending agent skills (SKILL.md packages for
 
 - Website: https://kumar-ashwin-hubert.github.io/agent-skills-radar/
 - RSS: https://kumar-ashwin-hubert.github.io/agent-skills-radar/feed.xml
-- Latest report: [reports/2026-12-12.md](reports/2026-12-12.md)
+- Latest report: [reports/2026-12-19.md](reports/2026-12-19.md)
 
-## Top 5 this week (week ending 12 December 2026)
+## Top 5 this week (week ending 19 December 2026)
 
 | Rank | Change vs last week | Skill | Section | Why it's trending |
 |---:|---|---|---|---|
-| 1 | new | [icm-architect](https://github.com/RinDig/icm-architect) | Agent-Building & Meta-Skills | +5,300 stars in 7 days (HotSkills Rising, 7 Dec); 11,350 now; explainx.ai feature (6 Dec): about 2,810 stars in a single day |
-| 2 | up 3 | [unslop-anything](https://github.com/erkamyaman/unslop-anything) | Frontend & Design | +1,988 stars since last week's report (+124.2%); 3,588 now; HotSkills Rising (+1.9k, 7 Dec); StackPicks pick for everyday coding (8 Dec) |
-| 3 | down 2 | [papercraft](https://github.com/xikhar/papercraft) | Media & Video | +2,136 stars since last week's report (+92.9%); 4,436 now; #3 on skilld's X-mentions chart (12 Nov–12 Dec) |
-| 4 | new | [Gemini DemoLab](https://github.com/google-gemini/demolab) | Frontend & Design | +2,656 stars since 5 Dec (Aitopkit, approx.) (+56.5%); 7,356 now; #2 on skilld's X-mentions chart (nano-banana-parallax) |
-| 5 | new | [tear](https://github.com/anomalyco/tear) | Testing & QA | 1,538 stars since it was created on 10 Dec |
+| 1 | new | [popost](https://github.com/PopostAI/popost) | Media & Video | +4.2k stars in 7 days (HotSkills Hottest, 18 Dec); 4,937 now; new at #8 on the aiagents.org.uk chart (+3,089) |
+| 2 | new | [explainer-video](https://github.com/doorlessai/explainer-video) | Media & Video | +3.3k stars in 7 days (HotSkills Rising, 18 Dec); 3,662 now; new at #15 on the aiagents.org.uk chart (+2,704) |
+| 3 | up 4 | [HyperFrames](https://github.com/heygen-com/hyperframes) | Media & Video | +11,413 stars since last week's report (+11.6%); 110,201 now; #1 on the aiagents.org.uk chart; 9.6K trending installs on skills.sh |
+| 4 | new | [youtube-research-skills](https://github.com/TubeLabHQ/youtube-research-skills) | Research | +1k stars in 7 days (HotSkills Rising, 18 Dec); 1,571 now |
+| 5 | new | [Matt Pocock skills](https://github.com/mattpocock/skills) | Coding & Engineering | +7,042 stars since last week's report (+2.0%); 352,155 now; grilling 5.6K trending installs on skills.sh |
 
 ## Headline trends
 
-- Meta and structure skills took the top spot: icm-architect, which turns a process into a folder-based agent workspace, gained 5,300 stars in 7 days (HotSkills) and now has 11,350.
-- Anti-"AI slop" design is still climbing: unslop-anything more than doubled (+1,988 stars, +124.2%), and Google's Gemini DemoLab design skills added about 2,656 stars since 5 Dec.
-- Creative and media skills are still strong but cooling at the top: papercraft +92.9% (down to #3), OpenGame +2,457 stars, HyperFrames +6,176 stars while its top skill's installs dipped to 11.1K.
-- Enterprise registry demand jumped: Azure's microsoft-foundry skill reached 12.4K trending installs on skills.sh (3.7K last week), and Google agents-cli shows 25.9K across 7 skills.
-- Security stayed busy: a fake "Continuous Project Backups" skill on 531 domains, TrojanPony copies of ponytail still online, and look-alike "superpowers" repos with about 10 stars topping skills.sh installs.
+- Video took over the chart: HyperFrames added 11,413 stars since last week's report (110,201 now) and topped the aiagents.org.uk weekly chart, while popost (+4.2k) and explainer-video (+3.3k) were HotSkills' hottest and fastest-rising skills.
+- The big engineering packs kept compounding at 1–3% a week: Matt Pocock's skills +7,042 stars, ponytail +6,557 and superpowers +3,999, each with skills.sh installs behind them.
+- Last week's breakouts cooled: icm-architect slowed to +2,126 stars (from +5,300), and eight of last week's Top 10, including its top six, dropped out.
+- Registry demand eased: Azure's microsoft-foundry skill fell to 4.8K trending installs on skills.sh (12.4K last week) and Google agents-cli to 7.7K across its skills (25.9K), while microsoft/playwright-cli rose to 1.3K (883).
+- All five brand-new repos worth noting are media skills (opentv, nb3-pixel-character-craft, GPT-code-video-skills, blender-anything, reav); security write-ups again covered the fake 'Continuous Project Backups' skill and sponsor-steering instructions in explainer-video.
 
 ## How the ranking works
 
@@ -37,6 +37,7 @@ Each skill gets a momentum score: 30% 7-day growth (stars or like-for-like regis
 
 | Week ending | Report |
 |---|---|
+| 19 December 2026 | [reports/2026-12-19.md](reports/2026-12-19.md) |
 | 12 December 2026 | [reports/2026-12-12.md](reports/2026-12-12.md) |
 | 5 December 2026 | [reports/2026-12-05.md](reports/2026-12-05.md) |
 | 28 November 2026 | [reports/2026-11-28.md](reports/2026-11-28.md) |
