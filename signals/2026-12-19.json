@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "collected_at": "2026-12-19T05:34:30.601922+00:00",
+ "window": {
+  "start": "2026-12-12",
+  "end": "2026-12-19"
+ },
+ "status": {
+  "hn:SKILL.md": "ok",
+  "hn:agent skills": "ok",
+  "hn:claude skills": "ok",
+  "hn:claude code skill": "ok",
+  "hn:agent skill": "ok",
+  "reddit:ClaudeAI": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 404: Not Found",
+  "reddit:ClaudeCode": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests",
+  "reddit:cursor": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests",
+  "reddit:ChatGPTCoding": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests",
+  "reddit:GithubCopilot": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 404: Not Found",
+  "reddit:LocalLLaMA": "json failed: HTTP Error 403: Blocked; rss failed: HTTP Error 429: Too Many Requests"
+ },
+ "hacker_news": [
+  {
+   "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+   "url": "https://github.com/skillland-io/skill-validator",
+   "hn_url": "https://news.ycombinator.com/item?id=50889337",
+   "points": 34,
+   "comments": 4,
+   "created_at": "2026-12-14T13:06:50Z"
+  },
+  {
+   "title": "Show HN: God's Eye in Design – agent skill that audits and fixes existing UI",
+   "url": "https://github.com/carlosphyll/gods-eye-in-design",
+   "hn_url": "https://news.ycombinator.com/item?id=50929480",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-17T01:59:10Z"
+  },
+  {
+   "title": "Show HN: AXM – The Universal CLI for Managing Agent Skills and Extensions",
+   "url": "https://axm.sh/blog/introducing-axm",
+   "hn_url": "https://news.ycombinator.com/item?id=50909430",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-15T19:22:13Z"
+  },
+  {
+   "title": "Show HN: Static pre-install scanner for agent skills (no LLM)",
+   "url": "https://uvp.diaporia.com/",
+   "hn_url": "https://news.ycombinator.com/item?id=50890169",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-14T14:07:04Z"
+  },
+  {
+   "title": "Review Agent Skills Before You Install Them",
+   "url": "https://blog.herlein.com/post/review-agent-skills-before-installing/",
+   "hn_url": "https://news.ycombinator.com/item?id=50883565",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-14T00:53:53Z"
+  },
+  {
+   "title": "Codex skill for Claude Code: how to use both AI coding agents together",
+   "url": "https://properpath.ai/resources/codex-skill-for-claude-code",
+   "hn_url": "https://news.ycombinator.com/item?id=50873096",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-13T05:24:49Z"
+  },
+  {
+   "title": "Claude writing skills vs. Gemini writing skills",
+   "url": null,
+   "hn_url": "https://news.ycombinator.com/item?id=50953592",
+   "points": 2,
+   "comments": 1,
+   "created_at": "2026-12-18T16:33:22Z"
+  },
+  {
+   "title": "Open source SEO AEO data mining and report",
+   "url": "https://github.com/mangollc/claude-seo-skill",
+   "hn_url": "https://news.ycombinator.com/item?id=50866397",
+   "points": 2,
+   "comments": 0,
+   "created_at": "2026-12-12T15:34:33Z"
+  },
+  {
+   "title": "Download FusionAuth with One Prompt",
+   "url": "https://fusionauth.io/blog/new-download-page-agent-skills",
+   "hn_url": "https://news.ycombinator.com/item?id=50942915",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-17T21:21:42Z"
+  },
+  {
+   "title": "Show HN: Skillworld – 2,727 agent skills scored, 290 kept, re-ranked daily",
+   "url": "https://github.com/Hitendra1632/skillworld",
+   "hn_url": "https://news.ycombinator.com/item?id=50938757",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-17T16:57:59Z"
+  },
+  {
+   "title": "Show HN: Swipe-left – Tinder for your agent's slop",
+   "url": "https://github.com/meffmadd/skills/blob/swipe-left/skills/swipe-left/README.md",
+   "hn_url": "https://news.ycombinator.com/item?id=50906508",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-15T15:58:31Z"
+  },
+  {
+   "title": "Visual Requirements Doc. Show, Don't Spec",
+   "url": "https://github.com/getdiby/agent-skills",
+   "hn_url": "https://news.ycombinator.com/item?id=50900974",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-15T04:29:15Z"
+  },
+  {
+   "title": "An Agent Skill that makes AI agents direct creative work instead of predicting",
+   "url": "https://github.com/D3Br4nd/Directing-Creative-Work",
+   "hn_url": "https://news.ycombinator.com/item?id=50876018",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-13T13:11:35Z"
+  },
+  {
+   "title": "Show HN: Multiple Claude Desktops, shares skills but no need to relogin",
+   "url": "https://jackson-cmd.github.io/claude-multi-desktop/",
+   "hn_url": "https://news.ycombinator.com/item?id=50954805",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-18T17:49:59Z"
+  },
+  {
+   "title": "Show HN: Teaching Claude how to draw",
+   "url": "https://github.com/jchapuis/drawing-skill",
+   "hn_url": "https://news.ycombinator.com/item?id=50952097",
+   "points": 1,
+   "comments": 0,
+   "created_at": "2026-12-18T14:40:13Z"
+  },
+  {
+   "title": "Show HN: Walkthrough, a human in the loop UI review skill for Claude",
+   "url": "https://github.com/JulioLabs/walkthrough",
+   "hn_url": "https://news.ycombinator.com/item?id=50902133",
+   "points": 1,
+   "comments": 2,
+   "created_at": "2026-12-15T07:57:47Z"
+  }
+ ],
+ "reddit": []
+}
