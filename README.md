@@ -4,6 +4,7 @@ A weekly, evidence-based ranking of trending agent skills (SKILL.md packages for
 
 - Website: https://kumar-ashwin-hubert.github.io/agent-skills-radar/
 - RSS: https://kumar-ashwin-hubert.github.io/agent-skills-radar/feed.xml
+- ⭐ My Picks (my personal catalogue of skills and agents): [catalogue/README.md](catalogue/README.md)
 - Latest report: [reports/2026-12-19.md](reports/2026-12-19.md)
 
 ## Top 5 this week (week ending 19 December 2026)
