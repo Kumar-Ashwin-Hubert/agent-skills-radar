@@ -52,6 +52,12 @@ jobs:
               print(f"Wrote {path} ({len(data)} bytes)")
           PY
 
+      - name: Keep the My Picks link in the README
+        run: |
+          if [ -f .github/scripts/build-catalogue.py ]; then
+            python3 .github/scripts/build-catalogue.py --readme-only
+          fi
+
       - name: Commit and push to main
         env:
           COMMIT_MSG: ${{ github.event.client_payload.message }}

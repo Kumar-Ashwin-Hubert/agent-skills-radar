@@ -1,0 +1,42 @@
+# Rebuilds the My Picks index (catalogue/README.md) whenever a catalogue
+# item changes, and keeps the "My Picks" link in the main README.
+name: Build My Picks catalogue
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catalogue/items/**"
+      - ".github/scripts/build-catalogue.py"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [build-catalogue]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Build the index
+        run: python3 .github/scripts/build-catalogue.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogue/README.md README.md
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "My Picks: rebuild catalogue index"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{%- assign labels = "want-to-try:💡 Want to try|trying:🧪 Trying now|tried-keep:✅ Tried — keep|using:⭐ Using regularly|not-for-me:❌ Not for me|archived:🗄️ Archived" | split: "|" -%}
+{%- assign status_label = page.status -%}
+{%- for l in labels -%}{%- assign kv = l | split: ":" -%}{%- if kv[0] == page.status -%}{%- assign status_label = kv[1] -%}{%- endif -%}{%- endfor -%}
+<p><a href="{{ '/catalogue/' | relative_url }}">← My Picks</a></p>
+<table>
+  <tr><th>Status</th><td>{{ status_label }}{% if page.rating %} · {% for i in (1..page.rating) %}⭐{% endfor %}{% endif %}</td></tr>
+  <tr><th>Type</th><td>{{ page.type }}</td></tr>
+  {% if page.category %}<tr><th>Category</th><td>{{ page.category }}</td></tr>{% endif %}
+  {% if page.platforms %}<tr><th>Platforms</th><td>{{ page.platforms | join: ", " }}</td></tr>{% endif %}
+  {% if page.link %}<tr><th>Link</th><td><a href="{{ page.link }}">{% if page.repo %}{{ page.repo }}{% else %}{{ page.link }}{% endif %}</a></td></tr>{% endif %}
+  {% if page.priority and page.status == "want-to-try" %}<tr><th>Priority</th><td>{{ page.priority }}</td></tr>{% endif %}
+  {% if page.tags and page.tags.size > 0 %}<tr><th>Tags</th><td>{{ page.tags | join: ", " }}</td></tr>{% endif %}
+  {% if page.found_via %}<tr><th>Found via</th><td>{{ page.found_via }}</td></tr>{% endif %}
+  {% if page.date_found %}<tr><th>Found</th><td>{{ page.date_found }}</td></tr>{% endif %}
+  {% if page.date_tried %}<tr><th>Tried</th><td>{{ page.date_tried }}</td></tr>{% endif %}
+</table>
+{{ content }}
