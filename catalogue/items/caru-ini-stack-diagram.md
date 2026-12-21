@@ -2,7 +2,7 @@
 layout: pick
 title: stack-diagram
 type: Skill
-status: want-to-try
+status: using
 priority: medium
 rating:
 link: https://github.com/caru-ini/stack-diagram
@@ -12,7 +12,7 @@ category: Docs & Writing
 tags: [architecture-diagram, azure, drawio, html, png]
 found_via:
 date_found: 2026-12-22
-date_tried:
+date_tried: 2026-12-22
 ---
 
 ## What it does
@@ -27,7 +27,7 @@ Fast architecture diagrams with official Azure icons and draw.io export: handy f
 - After drawing, it offers once to post the diagram to a public gallery (stacks.caru.moe) and asks for a yes twice. Say no for anything customer-related.
 
 ## My verdict
-
+Using: great for building good architecture diagrams.
 
 ## Notes & learnings
 
